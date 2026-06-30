@@ -16,7 +16,7 @@ Project consists of configuring Windows Server 2025 post-installation tasks, inc
 
 - <b>Windows Servevr 2025 DataCenter Evaluation Edition (Desktop Experience)</b>
 
-<h2>PART 4: Post-Installation Tasks</h2>
+<h2>PART 1: Essential System and Network Configuration</h2>
 
 <h3>Check Activation Status and Rename Computer</h3>
 
